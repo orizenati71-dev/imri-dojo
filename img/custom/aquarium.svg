@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" ><g stroke="#2a2438" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="18" y="36" width="184" height="146" rx="14" fill="#bfe9ff"/>
+<path d="M22,72 L198,72 L198,168 Q198,178 188,178 L32,178 Q22,178 22,168 Z" fill="#5fc4ee" stroke="none"/>
+<path d="M22,80 Q44,70 66,80 T110,80 T154,80 T198,80" fill="none" stroke="#ffffff" stroke-width="6"/>
+<path d="M22,72 L198,72" stroke="#2f8fc0" stroke-width="5"/>
+<rect x="24" y="166" width="172" height="14" rx="6" fill="#e5c07b" stroke="none"/>
+<path d="M76,130 Q96,108 124,130 Q96,152 76,130 Z" fill="#ff9f43"/>
+<path d="M76,130 L58,116 L58,144 Z" fill="#ff9f43"/>
+<circle cx="114" cy="126" r="4.5" fill="#2a2438" stroke="none"/>
+<circle cx="150" cy="104" r="5" fill="#e6f7ff" stroke="#8fd3ee" stroke-width="3"/>
+<circle cx="160" cy="88" r="3.5" fill="#e6f7ff" stroke="#8fd3ee" stroke-width="3"/>
+<path d="M20,36 L20,28 Q20,22 28,22 L192,22 Q200,22 200,28 L200,36" fill="#9aa7b8"/>
+<path d="M42,52 L42,100" stroke="#fff" stroke-width="7" stroke-opacity=".7"/>
+</g></svg>
